@@ -16,6 +16,16 @@ Switch themes instantly from **Settings → Appearance**, `neodesk theme apply <
 | **`powder-blue`** | Soft sky-blue accents over midnight glass |
 | **`rose-gold`** *(default)* | Warm rose-gold highlights over deep obsidian glass |
 
+### Theme-Matched 4K Wallpapers & Live Wallpapers
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/wallpapers-arc-burst.png" alt="NeoDesk Arc Burst Eclipse 4K Theme-Matched Wallpapers" width="94%">
+</p>
+
+Every built-in theme ships with its own bespoke 4K (3840×2160) **Arc Burst Eclipse** wallpaper (`data/wallpapers/neodesk-<theme>.png`) tuned for ultrawide, 16:10 Retina, 16:9, and portrait displays:
+- **Automatic Theme Switching:** Leaving `[wallpaper] image = ""` automatically transitions your desktop, lock screen, and login greeter to the matching **Arc Burst Eclipse** wallpaper whenever you switch themes. Setting any custom static or live wallpaper preserves your custom choice across theme switches.
+- **Native Live Wallpapers (Zero Performance Tax During Gaming):** Point Settings → Wallpaper (or `[wallpaper] image`) at any `MP4`, `WebM`, `MKV`, `MOV`, animated `GIF`, animated `WebP`, or unpacked **Wallpaper Engine** (`project.json`), **Lively Wallpaper** (`LivelyInfo.json`), or **Hidamari** folder. Live wallpapers automatically pause playback and yield 100% of GPU/CPU resources the moment Game Mode or any fullscreen game/video activates.
+
 ### Theme Gallery
 
 <table>
@@ -25,8 +35,8 @@ Switch themes instantly from **Settings → Appearance**, `neodesk theme apply <
       <sub><strong>Sand</strong> — Centered frosted-glass OS Installer</sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/theme-slate-settings.png" alt="Slate Theme — Settings" width="100%"><br>
-      <sub><strong>Slate</strong> — Settings Appearance</sub>
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/theme-slate-settings.png" alt="Slate Theme — Settings Gaming & Consoles" width="100%"><br>
+      <sub><strong>Slate</strong> — Settings → Gaming &amp; Consoles</sub>
     </td>
   </tr>
   <tr>
@@ -41,8 +51,8 @@ Switch themes instantly from **Settings → Appearance**, `neodesk theme apply <
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/theme-sand-compat.png" alt="Sand Theme — Installed Apps & Game Library" width="100%"><br>
-      <sub><strong>Sand</strong> — Installed Apps &amp; Game Library</sub>
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/theme-sand-compat.png" alt="Sand Theme — NeoDesk Games Hub" width="100%"><br>
+      <sub><strong>Sand</strong> — Built-in NeoDesk Games Hub</sub>
     </td>
     <td width="50%" align="center">
       <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/settings-appearance.png" alt="Rose Gold Theme — Settings" width="100%"><br>
@@ -69,10 +79,11 @@ Run `neodesk theme apply [NAME]` to theme external desktop surfaces and re-sync 
 
 - **GTK 3 & GTK 4** (`NeoDesk` + `NeoDesk-Glass` themes)
 - **Installed Apps (`neodesk-compat`)** — automatically re-synced via `Win32Palette::from_theme` on every `neodesk theme apply` and silently synced on launch
-- **Icons** (`NeoDesk` accent-tinted folder icon theme + Win11 icon theme)
-- **Compositor** window borders & active glow (`neodesk-comp` / Hyprland)
-- **Kitty** / **NeoDesk Terminal** (`neodesk-theme.conf`)
-- **Waybar, mako, hyprlock, hyprtoolkit, SDDM** (opt-in via `themed_surfaces` in `config.toml`)
+- **Icons** (`NeoDesk` 15 bespoke Windows 11 Fluent scalable app SVGs + 21 Console ROM MIME SVGs + Win11 icon theme)
+- **Boot & Shutdown Splash** (5 theme-matched **Arc Burst Eclipse** Plymouth themes synced automatically via `neodesk-helper plymouth-theme <theme>`)
+- **Compositor** window borders & active glow (`neodesk-comp`)
+- **NeoDesk Terminal** (live theme-synced Arc Burst Eclipse wallpaper watermark + palette via `gio::FileMonitor`)
+- **Optional third-party surfaces** (Waybar, mako, hyprlock, hyprtoolkit, SDDM — opt-in via `themed_surfaces` in `config.toml`)
 
 Inspect or restore original files anytime:
 
