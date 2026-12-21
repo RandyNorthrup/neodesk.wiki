@@ -31,6 +31,12 @@ Every command below is implemented by the native `/usr/bin/neodesk` binary (`neo
 | `neodesk clipboard [toggle\|open\|close\|type\|clear\|clear-all\|list\|copy TEXT...]` | Open/manage `0600` SQLite Clipboard History, or `type` clipboard as direct keystrokes (`Super+Ctrl+V`) |
 | `neodesk colour-picker` | Open Screen Colour Picker (HEX, RGB, HSL, swatch history) |
 | `neodesk screenshot {screen\|selection\|toolbar\|window\|stop}` | Capture screenshots or control screen recordings |
+| `neodesk window list [--workspace N] [--json]` | List live compositor windows across all workspaces (including off-workspace background windows) with ID, workspace, title, app_id, geometry, and focus state |
+| `neodesk window capture TARGET OUT.png` | Off-screen render and capture any window (by hex/decimal ID, app_id, or title substring) to PNG without switching the active workspace or disturbing focus |
+| `neodesk window click TARGET X Y [--button left\|right\|middle] [--double]` | Deliver targeted Wayland pointer motion & click events in window-local logical coordinates to any window on any workspace without switching workspaces |
+| `neodesk window key TARGET KEY [--mod ctrl,shift,alt,super]` | Deliver targeted Wayland keyboard keystrokes to any window on any workspace without switching workspaces |
+| `neodesk window type TARGET TEXT` | Deliver targeted UTF-8 text input to any window on any workspace without switching workspaces |
+| `neodesk workspace capture N OUT.png` | Off-screen composite and capture an entire background or active workspace (`1..=9`) to PNG without switching the active workspace |
 | `neodesk osd ACTION` | Execute hardware action + show OSD card (`brightness-up`/`-down`, `kbd-up`/`-down`, `volume-up`/`-down`, `mute`, `media-play-pause`/`-next`/`-previous`, `show-*`) |
 | `neodesk notifications [state\|dnd-on\|dnd-off\|dnd-toggle\|dismiss-all\|clear\|restore]` | Inspect or control NeoDesk's native notification daemon |
 | `neodesk media [list\|eject TARGET]` | List mounted removable drives or safely unmount & power off `TARGET` |
@@ -56,8 +62,10 @@ Every command below is implemented by the native `/usr/bin/neodesk` binary (`neo
 | `neodesk store [--category gaming\|...]` | Open NeoDesk App Store (optionally jumping directly to Gaming or another category) |
 | `neodesk setup [--restore\|--check-components\|--install-components]` | Open the 7-step First-Run Setup Wizard, jump straight to Windows/Mac/Time Machine Data Transfer (`--restore`), or verify mandatory components |
 | `neodesk-installer [--demo]` | Launch the centered Sand frosted-glass NeoDesk OS bare-metal installer |
-| `neodesk comp [--auto\|--headless\|--nested\|--greeter\|--quiet]` | Run NeoDesk's standalone pure-Rust Wayland compositor (`neodesk-comp`) |
-| `neodesk bar [menubar {toggle\|show\|hide\|state}]` | Run the native Top Bar or toggle/inspect the 30 px Slide-Out App / Game / ROM Menu Bar Tray |
+| `neodesk drive-share [toggle\|open\|close\|stop\|status]` | Open Thunderbolt / USB-C Target Drive Share mode to expose selected drives R/W strictly while enabled (Windows, macOS, iOS, iPadOS, Linux) |
+| `neodesk cluster [toggle\|open\|close\|status\|probe\|worker\|encode\|llm\|offload]` | Open or manage the Thunderbolt Daisy-Chain Supercomputer Cluster (pool multi-device CPU, RAM & GPU for local LLMs, distributed `ffmpeg` encoding, and Moonlight GPU offload) |
+| `neodesk comp [float [ADDR] \| --auto \| --headless \| --nested \| --greeter \| --quiet]` | Run NeoDesk's standalone pure-Rust Wayland compositor (`neodesk-comp`) or toggle floating mode on a window |
+| `neodesk bar [menubar {toggle\|show\|hide\|state\|shift-on\|shift-off\|shift-state\|edit-shift}]` | Run the native Top Bar or control/customize the stateful 3D-flip Slide-Out App / Global Quick Actions Menu Bar Tray |
 | `scripts/dev-live-reload.sh [all\|shell\|bar\|compat\|explorer\|setup\|assets\|comp-preview]` | Live hot-swap updated NeoDesk binaries, ROM/MIME icons, wallpapers, and compositor config/shortcuts with zero logout |
 
 ---
