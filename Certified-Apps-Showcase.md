@@ -110,18 +110,8 @@ Always-running backup clients and background updaters (Microsoft OneDrive, Offic
       <sub><strong>Apple iTunes (64-bit)</strong> — Real physical USB iPhone detected live via NeoDesk's pure-Rust <code>neodesk-usbmux-bridge</code></sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/apple-icloud.png" alt="Apple iCloud for Windows on NeoDesk OS" width="100%"><br>
-      <sub><strong>Apple iCloud for Windows</strong> — Direct real-folder integration into <code>~/iCloudDrive</code> &amp; <code>~/Pictures/iCloud Photos</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
       <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/quickbooks-desktop.png" alt="Intuit QuickBooks Desktop Pro on NeoDesk OS" width="100%"><br>
-      <sub><strong>Intuit QuickBooks Desktop Pro</strong> — Full <code>.NET 4.8</code> + native Wayland &amp; <code>.qbw</code>/<code>.qbb</code> MIME association</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/quickbooks-installer.png" alt="Intuit QuickBooks Desktop Installer on NeoDesk OS" width="100%"><br>
-      <sub><strong>QuickBooks Desktop Installer</strong> — Clean native Wayland wizard without clipped owned windows</sub>
+      <sub><strong>Intuit QuickBooks Desktop Pro</strong> — Full <code>.NET 4.8</code>, native MSXML6, live SQL Anywhere 17 company file &amp; 2× Retina Wayland</sub>
     </td>
   </tr>
   <tr>
@@ -148,9 +138,9 @@ Always-running backup clients and background updaters (Microsoft OneDrive, Offic
 
 ---
 
-## Full Adobe Creative Cloud Suite (22 / 22 Certified Bare-Metal Native)
+## Adobe Creative Cloud Suite (Visually Verified Bare-Metal Native)
 
-All 22 Creative Cloud desktop apps were installed from genuine Creative Cloud Desktop licensing using NeoDesk's 100% clean-room `mspatcha` PA19 engine, Mesa Rusticl Intel OpenCL 3.1, DXVK/VKD3D-Proton DX12, and Intel VPL hardware video decode/encode — running natively on 2× Retina Wayland.
+Installed from genuine Creative Cloud Desktop licensing using NeoDesk's 100% clean-room `mspatcha` PA19 engine, Mesa Rusticl Intel OpenCL 3.1, DXVK/VKD3D-Proton DX12, and Intel VPL hardware video decode/encode — running natively on 2× Retina Wayland. Every capture below is visually audited error-free.
 
 <table>
   <tr>
@@ -239,28 +229,184 @@ All 22 Creative Cloud desktop apps were installed from genuine Creative Cloud De
       <sub><strong>Adobe Dimension</strong> — 3D product staging &amp; material rendering</sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/adobe-substance-painter.png" alt="Adobe Substance 3D Painter on NeoDesk OS" width="100%"><br>
-      <sub><strong>Substance 3D Painter</strong> — Real-time PBR 3D texture painting</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/adobe-substance-designer.png" alt="Adobe Substance 3D Designer on NeoDesk OS" width="100%"><br>
-      <sub><strong>Substance 3D Designer</strong> — Node-based procedural material authoring</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/adobe-substance-stager.png" alt="Adobe Substance 3D Stager on NeoDesk OS" width="100%"><br>
-      <sub><strong>Substance 3D Stager</strong> — 3D scene lighting &amp; composition</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/adobe-substance-sampler.png" alt="Adobe Substance 3D Sampler on NeoDesk OS" width="100%"><br>
-      <sub><strong>Substance 3D Sampler</strong> — Photo-to-material capture &amp; filters</sub>
-    </td>
-    <td width="50%" align="center">
       <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/adobe-substance-modeler.png" alt="Adobe Substance 3D Modeler on NeoDesk OS" width="100%"><br>
       <sub><strong>Substance 3D Modeler</strong> — Signed-distance-field 3D sculpting</sub>
     </td>
+  </tr>
+</table>
+
+---
+
+## Multi-Hardware Desktop, Studio, Engineering &amp; Package Manager Showcase (`winget` + `choco` on Intel Iris Xe)
+
+Installed directly via NeoDesk OS's native **`winget`** and **`choco` (PowerShell 7.7.1)** package managers on a second bare-metal test laptop (**Lenovo ThinkPad L14 Gen 2 — Intel Core i5-1135G7 / Intel TigerLake Iris Xe**), with zero manual runtime setup and every capture visually audited error-free:
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/audacity-4.png" alt="Audacity 4.0 Qt6 Quick Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>Audacity 4.0</strong> — Full Qt6 Quick GPU studio UI via native <code>QSG_RHI_BACKEND=opengl</code></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/reaper-daw.png" alt="REAPER v7.86 DAW Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>REAPER v7.86 DAW</strong> — Multitrack audio studio running bare-metal on Intel Iris Xe Wayland</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/handbrake.png" alt="HandBrake .NET 10 WPF Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>HandBrake (<code>.NET 10.0</code> WPF)</strong> — Zero-config auto-provisioned Microsoft <code>.NET 10</code> Desktop Runtime via <code>winget</code></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/ltspice.png" alt="Analog Devices LTspice 26.2.1 Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>Analog Devices LTspice 26.2.1</strong> — Electronic circuit simulator &amp; waveform engine</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/qbittorrent.png" alt="qBittorrent v5.3.1 Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>qBittorrent v5.3.1</strong> — Native Qt6 client with live DHT peer discovery</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/db-browser-sqlite.png" alt="DB Browser for SQLite Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>DB Browser for SQLite</strong> — Crisp Qt6 database studio with zero <code>EnableNonClientDpiScaling</code> dialogs</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/sublime-text-4.png" alt="Sublime Text 4 Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>Sublime Text 4</strong> — Hardware-accelerated code editor on pure native Wayland</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/heidisql.png" alt="HeidiSQL 12.23 Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>HeidiSQL 12.23</strong> — Full SQL client with compositor-clamped Delphi dialogs</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/hxd-hex-editor.png" alt="HxD Hex Editor Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>HxD Hex Editor</strong> — Binary &amp; disk inspector with live Data Inspector panel</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/foobar2000.png" alt="foobar2000 v2.26.4 Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>foobar2000 v2.26.4</strong> — Audiophile music library &amp; playback suite</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/sumatrapdf.png" alt="SumatraPDF 3.6.1 x64 Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>SumatraPDF 3.6.1 x64</strong> — Automatic portable-ZIP extraction &amp; native icon wiring via <code>winget</code></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/7zip-fm.png" alt="7-Zip File Manager Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>7-Zip File Manager</strong> — Automatic GUI primary entry (<code>7zFM.exe</code>) alongside <code>7z</code> CLI shim</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/peazip.png" alt="PeaZip via Chocolatey showing real C: NVMe and D: USB flash drive on NeoDesk OS" width="100%"><br>
+      <sub><strong>PeaZip (<code>choco</code> + PowerShell 7.7.1)</strong> — Live <code>C:</code> NVMe &amp; real automounted <code>D:</code> USB drive visible natively</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/hwmonitor.png" alt="CPUID HWMonitor reading real ThinkPad hardware telemetry on NeoDesk OS" width="100%"><br>
+      <sub><strong>CPUID HWMonitor</strong> — Live <code>Intel Core i5-1135G7</code>, RAM, NVMe &amp; network interface telemetry</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/vscode.png" alt="Microsoft Visual Studio Code Native on NeoDesk OS via Zero-Override Auto-DXVK" width="100%"><br>
+      <sub><strong>Visual Studio Code (Electron/Chromium)</strong> — Crisp GPU rendering via automatic bundled DirectComposition DXVK (zero Chromium flags)</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/obsidian.png" alt="Obsidian 1.15.1 Native on NeoDesk OS via Zero-Override Auto-DXVK" width="100%"><br>
+      <sub><strong>Obsidian 1.15.1 (Electron/Chromium)</strong> — Full dark vault launcher via automatic bundled DirectComposition DXVK</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/freecad.png" alt="FreeCAD 26.3.0 3D CAD Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>FreeCAD 26.3.0 (Qt6 / Coin3D)</strong> — Parametric 3D CAD studio running natively on Intel Iris Xe Wayland</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/kicad-10.png" alt="KiCad 10.0 EDA Suite Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>KiCad 10.0 (wxWidgets EDA)</strong> — Schematic, PCB, Footprint &amp; Gerber suite running natively via <code>winget</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/musescore-4.png" alt="MuseScore Studio 4 Qt6 Quick Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>MuseScore Studio 4.7.8 (Qt6 Quick)</strong> — Full notation studio rendered via default <code>QSG_RHI_BACKEND=opengl</code></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/inkscape.png" alt="Inkscape 1.4.4 GTK3 Vector Editor Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>Inkscape 1.4.4 (GTK3)</strong> — Native dark vector graphics studio installed via <code>winget</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/localsend.png" alt="LocalSend 1.19.1 Flutter ANGLE App Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>LocalSend 1.19.1 (Flutter / ANGLE)</strong> — Hardware-accelerated Flutter LAN file transfer running natively on Wayland</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/bleachbit.png" alt="BleachBit 6.0.6 GTK3 System Cleaner Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>BleachBit 6.0.6 (GTK3)</strong> — Crisp dark-themed Windows utility installed cleanly via <code>winget</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/reason-13-daw.png" alt="Reason 13 DAW with Live ASIO WineASIO Driver on NeoDesk OS" width="100%"><br>
+      <sub><strong>Reason 13 DAW</strong> — Full Rack, Mixer &amp; Sequencer with live <code>ASIO WineASIO Driver</code> over PipeWire-JACK</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/q-sys-designer-910.png" alt="QSC Q-SYS Designer 9.10.0 WPF Schematic Studio Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>QSC Q-SYS Designer 9.10.0</strong> — Full-screen <code>.NET 4.8</code> WPF audio/DSP schematic studio on native Wayland</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/quicken-2016.png" alt="Quicken 2016 Home and Business Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>Quicken 2016 Home &amp; Business</strong> — Full <code>.NET 4.8</code> ledger app &amp; native <code>.QDF</code> file dialog on Wayland</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/obs-studio-windows.png" alt="OBS Studio 31.0.1 Windows Edition Running at 30 FPS via Vulkan DXVK on NeoDesk OS" width="100%"><br>
+      <sub><strong>OBS Studio 31.0.1 (Windows)</strong> — Full studio canvas &amp; audio mixer at <code>30.00 / 30.00 FPS</code> (<code>CPU: 2.4%</code>) on Iris Xe Vulkan</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/3utools-v3.png" alt="3uTools V3.20 Qt5 WebEngine iOS Manager Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>3uTools V3.20 (x64)</strong> — Crisp Qt5 + WebEngine iOS device manager paired with NeoDesk's Apple USB bridge</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/cpu-z-211.png" alt="CPUID CPU-Z 2.11.2 Reading Bare-Metal Tiger Lake CPU Telemetry on NeoDesk OS" width="100%"><br>
+      <sub><strong>CPUID CPU-Z 2.11.2 (x64)</strong> — Real bare-metal Tiger Lake-U CPU, AVX-512, and L1/L2/L3 cache telemetry</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/drug-wars-underworld.png" alt="Drug Wars Underworld 1.31 Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>Drug Wars: Underworld 1.31</strong> — Classic Win32 strategy game running natively on NeoDesk Wayland</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/novalct-570.png" alt="NovaStar NovaLCT V5.7.0 LED Wall Controller Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>NovaStar NovaLCT V5.7.0</strong> — Full <code>.NET 4.8</code> LED wall controller &amp; live <code>MarsServerProvider</code> on <code>wine-neodesk</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/vectric-vcarve-pro-13.png" alt="Vectric VCarve Pro 13.006 2D and 3D CNC CAD CAM Studio Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>Vectric VCarve Pro 13.006 (x64)</strong> — Full 2D/3D CNC CAD/CAM workspace, vector/3D modeling &amp; toolpath engine on native Wayland</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/vectric-aspire-13.png" alt="Vectric Aspire 13.006 3D Relief Sculpting and CNC Studio Native on NeoDesk OS" width="100%"><br>
+      <sub><strong>Vectric Aspire 13.006 (x64)</strong> — Full 3D relief sculpting, modeling tools &amp; hardware OpenGL CNC canvas on native Wayland</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/RandyNorthrup/neodesk/main/docs/media/showcase/transmac-104.png" alt="Acute Systems TransMac v10.4 Browsing Live Apple HFS+ Volume on NeoDesk OS" width="100%"><br>
+      <sub><strong>Acute Systems TransMac v10.4</strong> — Live Apple HFS+ disk image volume &amp; file browser running cleanly on <code>wine-neodesk 11.10.256-14</code></sub>
+    </td>
+    <td width="50%" align="center"></td>
   </tr>
 </table>
